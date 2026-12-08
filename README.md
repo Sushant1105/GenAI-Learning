@@ -41,11 +41,20 @@ Langchain/
 
 ## Current Progress
 
-### Chat Models
 
-- Running local LLMs using Ollama
-- Connecting Ollama with LangChain
-- Experimenting with Hugging Face models
+### Chat Models
+- Understanding Chat Models
+- Closed-source Chat Models
+- Open-source Chat Models
+- Using Ollama
+- Using Hugging Face
+- Integrating models with LangChain
+
+### Embedding Models
+- Understanding Text Embeddings
+- Embedding Models using OpenAI
+- Embedding Models using Hugging Face
+- Comparing embedding approaches
 
 ## Goal
 

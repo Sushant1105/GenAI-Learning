@@ -56,6 +56,14 @@ Langchain/
 - Embedding Models using Hugging Face
 - Comparing embedding approaches
 
+### Prompt Engineering and Prompt Templates
+
+- Understanding Prompt Templates
+- Creating dynamic prompts
+- Using LangChain PromptTemplate
+- Working with JSON-based prompt templates
+- Building a simple prompt UI
+
 ## Goal
 
 To understand Generative AI concepts deeply and build practical AI-powered applications.

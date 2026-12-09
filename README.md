@@ -64,6 +64,12 @@ Langchain/
 - Working with JSON-based prompt templates
 - Building a simple prompt UI
 
+### Structured Output
+- Pydantic
+- TypedDict
+- JSON Schema
+- Structured responses using LangChain
+
 ## Goal
 
 To understand Generative AI concepts deeply and build practical AI-powered applications.

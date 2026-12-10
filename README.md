@@ -33,6 +33,7 @@ This repository documents my journey of learning Generative AI and building appl
 Langchain/
 ├── ChatModels/
 ├── PromptTemplates/
+├── StructuredOutput/
 ├── OutputParsers/
 ├── Chains/
 ├── RAG/
@@ -69,6 +70,13 @@ Langchain/
 - TypedDict
 - JSON Schema
 - Structured responses using LangChain
+
+### Output Parsers
+- String Output Parser
+- JSON Output Parser
+- Structured Output Parser
+- Pydantic Output Parser
+- Converting LLM responses into structured formats
 
 ## Goal
 

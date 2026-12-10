@@ -78,6 +78,13 @@ Langchain/
 - Pydantic Output Parser
 - Converting LLM responses into structured formats
 
+### Chains
+- Basic Chains
+- Sequential Chains
+- Parallel Chains
+- Conditional Chains
+- Building multi-step LLM workflows
+
 ## Goal
 
 To understand Generative AI concepts deeply and build practical AI-powered applications.

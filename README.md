@@ -85,6 +85,14 @@ Langchain/
 - Conditional Chains
 - Building multi-step LLM workflows
 
+### Runnables
+- RunnableSequence
+- RunnableParallel
+- RunnableLambda
+- RunnableBranch
+- Runnable methods: invoke(), batch(), stream()
+- LangChain Expression Language (LCEL)
+
 ## Goal
 
 To understand Generative AI concepts deeply and build practical AI-powered applications.

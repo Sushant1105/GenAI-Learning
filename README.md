@@ -93,6 +93,14 @@ Langchain/
 - Runnable methods: invoke(), batch(), stream()
 - LangChain Expression Language (LCEL)
 
+### Document Loaders
+- TextLoader
+- PyPDFLoader
+- CSVLoader
+- WebBaseLoader
+- Understanding Document objects and metadata
+- Loading documents from different sources
+
 ## Goal
 
 To understand Generative AI concepts deeply and build practical AI-powered applications.

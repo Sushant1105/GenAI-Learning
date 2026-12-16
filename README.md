@@ -101,6 +101,14 @@ Langchain/
 - Understanding Document objects and metadata
 - Loading documents from different sources
 
+### Text Splitters
+- CharacterTextSplitter
+- RecursiveCharacterTextSplitter
+- TokenTextSplitter
+- Chunk size and chunk overlap
+- split_text() and split_documents()
+- Document chunking for RAG applications
+
 ## Goal
 
 To understand Generative AI concepts deeply and build practical AI-powered applications.

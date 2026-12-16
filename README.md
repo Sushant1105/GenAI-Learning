@@ -109,6 +109,16 @@ Langchain/
 - split_text() and split_documents()
 - Document chunking for RAG applications
 
+### Vector Stores
+- Understanding vector databases and embeddings
+- Chroma
+- FAISS
+- Adding documents to vector stores
+- Semantic similarity search
+- similarity_search()
+- similarity_search_with_score()
+- Converting vector stores into retrievers
+
 ## Goal
 
 To understand Generative AI concepts deeply and build practical AI-powered applications.

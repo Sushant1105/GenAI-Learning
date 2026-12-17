@@ -119,6 +119,14 @@ Langchain/
 - similarity_search_with_score()
 - Converting vector stores into retrievers
 
+### Retrievers
+- Vector Store Retrievers
+- Similarity Search
+- Maximum Marginal Relevance (MMR)
+- Retriever interface using invoke()
+- Connecting vector stores with retrievers
+- Retrieving relevant document chunks
+
 ## Goal
 
 To understand Generative AI concepts deeply and build practical AI-powered applications.

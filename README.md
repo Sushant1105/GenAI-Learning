@@ -127,6 +127,13 @@ Langchain/
 - Connecting vector stores with retrievers
 - Retrieving relevant document chunks
 
+### Retrieval-Augmented Generation (RAG)
+- RAG Fundamentals and Architecture
+- Indexing Pipeline
+- Retrieval and Generation Pipeline
+- Context Grounding
+- PDF Question Answering System (In Progress)
+
 ## Goal
 
 To understand Generative AI concepts deeply and build practical AI-powered applications.
